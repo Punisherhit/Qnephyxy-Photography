@@ -1,29 +1,29 @@
 import { Button } from "@/components/ui/button";
-import { MessageCircle, Facebook, Instagram, Twitter } from "lucide-react";
+import { MessageCircle, Facebook, Instagram, Twitter, Mail } from "lucide-react";
 
 const socialLinks = [
   {
     name: "WhatsApp",
     icon: MessageCircle,
-    url: "https://wa.me/1234567890",
+    url: "https://wa.me/254703180048",
     color: "hover:bg-green-500 hover:text-white",
   },
   {
     name: "Facebook",
     icon: Facebook,
-    url: "https://facebook.com/yourprofile",
+    url: "https://facebook.com/qnephyxyphotography",
     color: "hover:bg-blue-600 hover:text-white",
   },
   {
     name: "Instagram",
     icon: Instagram,
-    url: "https://instagram.com/yourprofile",
+    url: "https://instagram.com/qnephyxyphotography",
     color: "hover:bg-pink-600 hover:text-white",
   },
   {
     name: "Twitter",
     icon: Twitter,
-    url: "https://twitter.com/yourprofile",
+    url: "https://twitter.com/qnephyxyphotography",
     color: "hover:bg-sky-500 hover:text-white",
   },
 ];
@@ -65,8 +65,22 @@ export const Contact = () => {
           </div>
 
           <div className="pt-8 space-y-2 text-primary-foreground/60 animate-fade-in">
-            <p>Email: contact@lensart.com</p>
-            <p>Phone: +1 (234) 567-890</p>
+            <a 
+              href="mailto:nephyxylynquarta96@gmail.com" 
+              className="flex items-center justify-center gap-2 hover:text-accent transition-colors"
+            >
+              <Mail className="w-4 h-4" />
+              nephyxylynquarta96@gmail.com
+            </a>
+            <a 
+              href="https://wa.me/254703180048" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 hover:text-accent transition-colors"
+            >
+              <MessageCircle className="w-4 h-4" />
+              +254 703 180 048
+            </a>
           </div>
         </div>
       </div>
