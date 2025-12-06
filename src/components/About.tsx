@@ -9,7 +9,7 @@ export const About = () => {
             <div className="aspect-square rounded-2xl overflow-hidden shadow-strong">
               <img 
                 src={photographerImg} 
-                alt="Professional Photographer" 
+                alt="Qnephyxy Photography" 
                 className="w-full h-full object-cover"
               />
             </div>
@@ -18,12 +18,12 @@ export const About = () => {
 
           <div className="space-y-6 animate-fade-in">
             <div>
-              <h2 className="text-4xl md:text-5xl font-bold mb-2">Alex Morgan</h2>
+              <h2 className="text-4xl md:text-5xl font-bold mb-2">Qnephyxy</h2>
               <p className="text-accent text-xl font-medium">Professional Photographer</p>
             </div>
 
             <p className="text-muted-foreground text-lg leading-relaxed">
-              With over 10 years of experience, I specialize in capturing authentic moments that tell your unique story. 
+              Passionate about capturing authentic moments that tell your unique story. 
               From intimate weddings to corporate events, I bring creativity, professionalism, and a keen eye for detail to every project.
             </p>
 
@@ -36,7 +36,9 @@ export const About = () => {
                   "Event Coverage",
                   "Product Photography",
                   "Family Portraits",
-                  "Corporate Events"
+                  "Corporate Events",
+                  "Baby Showers",
+                  "Maternity Shoots"
                 ].map((service) => (
                   <li key={service} className="flex items-center gap-2 text-muted-foreground">
                     <div className="w-2 h-2 bg-accent rounded-full" />

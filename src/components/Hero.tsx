@@ -1,10 +1,11 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import { MessageCircle } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
 
 export const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-28">
       {/* Background Image with Overlay */}
       <div 
         className="absolute inset-0 bg-cover bg-center"
@@ -17,8 +18,8 @@ export const Hero = () => {
       <div className="relative z-10 container mx-auto px-4 text-center animate-fade-in">
         <div className="max-w-4xl mx-auto space-y-8">
           <h1 className="text-5xl md:text-7xl font-bold text-primary-foreground tracking-tight leading-tight">
-            Capturing Life's
-            <span className="block text-accent mt-2">Beautiful Moments</span>
+            Qnephyxy
+            <span className="block text-accent mt-2">Photography</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto">
@@ -26,16 +27,21 @@ export const Hero = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
+            <a 
+              href="https://wa.me/254703180048?text=Hello!%20I%20would%20like%20to%20book%20a%20photography%20session."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white px-8 gap-2">
+                <MessageCircle className="w-5 h-5" />
+                Book Now
+              </Button>
+            </a>
             <Link to="/gallery">
               <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 px-8">
                 View My Work
               </Button>
             </Link>
-            <a href="#contact">
-              <Button size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary px-8">
-                Get in Touch
-              </Button>
-            </a>
           </div>
         </div>
       </div>
