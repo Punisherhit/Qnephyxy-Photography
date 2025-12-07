@@ -1,5 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
-import { Camera, Phone, Mail, Facebook, Twitter, Instagram } from "lucide-react";
+import { Camera, Phone, Mail, Facebook, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const contactLinks = [
@@ -16,17 +16,12 @@ const contactLinks = [
   {
     icon: Facebook,
     label: "Facebook",
-    href: "https://facebook.com/qnephyxyphotography",
-  },
-  {
-    icon: Twitter,
-    label: "Twitter",
-    href: "https://twitter.com/qnephyxyphotography",
+    href: "https://web.facebook.com/qnephyxyphotograph",
   },
   {
     icon: Instagram,
     label: "Instagram",
-    href: "https://instagram.com/qnephyxyphotography",
+    href: "https://www.instagram.com/qnephyxy/",
   },
 ];
 
