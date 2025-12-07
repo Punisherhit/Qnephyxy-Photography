@@ -16,27 +16,27 @@ export const Footer = () => {
             </p>
           </div>
           
-          {/* Right side - Designer credit */}
-          <div className="flex flex-col items-center md:items-end gap-1">
+          {/* Center-right - Designer credit */}
+          <div className="flex flex-col items-center gap-1 md:mr-20">
             <p className="text-primary-foreground/60 text-xs">
               Design by: <span className="font-semibold text-accent">ANTHONY DERIC</span>
             </p>
-            <div className="flex items-center gap-3">
+            <div className="flex flex-col sm:flex-row items-center gap-2 text-xs">
               <a 
                 href="https://wa.me/254103120054" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="text-primary-foreground/60 hover:text-accent transition-colors"
-                aria-label="WhatsApp"
+                className="flex items-center gap-1 text-primary-foreground/60 hover:text-accent transition-colors"
               >
-                <MessageCircle className="w-4 h-4" />
+                <MessageCircle className="w-3.5 h-3.5" />
+                <span>+254 103 120 054</span>
               </a>
               <a 
                 href="mailto:antondewin457@gmail.com" 
-                className="text-primary-foreground/60 hover:text-accent transition-colors"
-                aria-label="Email"
+                className="flex items-center gap-1 text-primary-foreground/60 hover:text-accent transition-colors"
               >
-                <Mail className="w-4 h-4" />
+                <Mail className="w-3.5 h-3.5" />
+                <span>antondewin457@gmail.com</span>
               </a>
             </div>
           </div>
