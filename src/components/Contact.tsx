@@ -34,7 +34,7 @@ export const Contact = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 animate-fade-in">
+          <div className="flex flex-wrap justify-center gap-6 animate-fade-in">
             {socialLinks.map((social) => {
               const Icon = social.icon;
               return (
@@ -57,6 +57,9 @@ export const Contact = () => {
               );
             })}
           </div>
+
+          {/* Separator */}
+          <div className="w-full h-1 bg-accent/30 rounded-full mt-8"></div>
 
           <div className="pt-8 space-y-2 text-primary-foreground/60 animate-fade-in">
             <a 
