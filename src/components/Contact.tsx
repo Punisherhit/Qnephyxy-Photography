@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { MessageCircle, Facebook, Instagram, Twitter, Mail } from "lucide-react";
+import { MessageCircle, Facebook, Instagram, Mail } from "lucide-react";
 
 const socialLinks = [
   {
@@ -11,20 +11,14 @@ const socialLinks = [
   {
     name: "Facebook",
     icon: Facebook,
-    url: "https://facebook.com/qnephyxyphotography",
+    url: "https://web.facebook.com/qnephyxyphotograph",
     color: "hover:bg-blue-600 hover:text-white",
   },
   {
     name: "Instagram",
     icon: Instagram,
-    url: "https://instagram.com/qnephyxyphotography",
+    url: "https://www.instagram.com/qnephyxy/",
     color: "hover:bg-pink-600 hover:text-white",
-  },
-  {
-    name: "Twitter",
-    icon: Twitter,
-    url: "https://twitter.com/qnephyxyphotography",
-    color: "hover:bg-sky-500 hover:text-white",
   },
 ];
 
