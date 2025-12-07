@@ -11,7 +11,10 @@ import {
   Package,
   Users,
   Sparkles,
-  UserCircle2
+  UserCircle2,
+  GraduationCap,
+  Landmark,
+  Sunset
 } from "lucide-react";
 
 export const categories = [
@@ -26,6 +29,9 @@ export const categories = [
   { id: "maternity", name: "Maternity Shoots", icon: Users },
   { id: "engagement", name: "Engagements", icon: Sparkles },
   { id: "family", name: "Family Portraits", icon: UserCircle2 },
+  { id: "graduation", name: "Graduation", icon: GraduationCap },
+  { id: "traditional", name: "Traditional", icon: Landmark },
+  { id: "sunsets", name: "Sunsets", icon: Sunset },
 ];
 
 export const Categories = () => {
