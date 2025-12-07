@@ -18,6 +18,9 @@ import product1 from "@/assets/gallery/product-1.jpg";
 import maternity1 from "@/assets/gallery/maternity-1.jpg";
 import engagement1 from "@/assets/gallery/engagement-1.jpg";
 import family1 from "@/assets/gallery/family-1.jpg";
+import graduation1 from "@/assets/gallery/graduation-1.jpg";
+import traditional1 from "@/assets/gallery/traditional-1.jpg";
+import sunsets1 from "@/assets/gallery/sunsets-1.jpg";
 
 const galleryImages = [
   { id: "1", src: street1, category: "street", alt: "Street Photography" },
@@ -31,6 +34,9 @@ const galleryImages = [
   { id: "9", src: maternity1, category: "maternity", alt: "Maternity Photoshoot" },
   { id: "10", src: engagement1, category: "engagement", alt: "Engagement Session" },
   { id: "11", src: family1, category: "family", alt: "Family Portrait" },
+  { id: "12", src: graduation1, category: "graduation", alt: "Graduation Photography" },
+  { id: "13", src: traditional1, category: "traditional", alt: "Traditional Cultural Photography" },
+  { id: "14", src: sunsets1, category: "sunsets", alt: "Sunset Photography" },
 ];
 
 const Gallery = () => {
