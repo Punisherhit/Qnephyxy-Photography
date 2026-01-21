@@ -17,7 +17,7 @@ import studio1 from "@/assets/gallery/studio-1.jpg";
 import product1 from "@/assets/gallery/product-1.jpg";
 import maternity1 from "@/assets/gallery/maternity-1.jpg";
 import engagement1 from "@/assets/gallery/engagement-1.jpg";
-import family1 from "@/assets/gallery/family-1.jpg";
+import family1 from "@/assets/gallery/family-1.jpeg";
 import graduation1 from "@/assets/gallery/graduation-1.jpg";
 import traditional1 from "@/assets/gallery/traditional-1.jpg";
 import sunsets1 from "@/assets/gallery/sunsets-1.jpg";
